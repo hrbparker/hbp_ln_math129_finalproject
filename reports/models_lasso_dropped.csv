@@ -1,0 +1,13 @@
+task,grouping,group,n_features,never_kept,kept_under_20pct,kept_80pct_or_more,mean_share_folds_kept
+AD/MCI vs HC,speech_task,phonation,90,66,66,4,0.104
+AD/MCI vs HC,speech_task,pataka,90,61,61,8,0.147
+AD/MCI vs HC,speech_task,picture,90,66,66,5,0.118
+AD/MCI vs HC,speech_task,naming,90,70,70,8,0.133
+AD/MCI vs HC,family,gm,248,187,187,10,0.106
+AD/MCI vs HC,family,ns,112,76,76,15,0.17
+PD vs HC,speech_task,phonation,90,54,54,7,0.184
+PD vs HC,speech_task,pataka,90,49,49,10,0.209
+PD vs HC,speech_task,picture,90,61,61,7,0.156
+PD vs HC,speech_task,naming,90,69,69,3,0.082
+PD vs HC,family,gm,248,164,164,16,0.146
+PD vs HC,family,ns,112,69,69,11,0.184

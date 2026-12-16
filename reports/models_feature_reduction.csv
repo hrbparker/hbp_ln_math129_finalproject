@@ -1,0 +1,29 @@
+task,method,setting,features_in,features_kept,pct_removed,auc,auc_sd
+AD/MCI vs HC,Trill PCA,2048 -> 32 components,2408,392.0,83.7,,
+AD/MCI vs HC,L1 logistic,tuned penalty,392,73.0,81.4,0.937,0.022
+AD/MCI vs HC,Elastic net,tuned penalty,392,103.0,73.7,0.931,0.028
+AD/MCI vs HC,Random forest,features for 90% of importance,392,259.2,33.9,0.931,0.022
+AD/MCI vs HC,Lasso path,C=0.003,392,12.0,96.9,0.879,0.014
+AD/MCI vs HC,Lasso path,C=0.01,392,24.8,93.7,0.912,0.009
+AD/MCI vs HC,Lasso path,C=0.03,392,38.6,90.2,0.935,0.011
+AD/MCI vs HC,Lasso path,C=0.1,392,73.2,81.3,0.937,0.022
+AD/MCI vs HC,Lasso path,C=0.3,392,124.8,68.2,0.917,0.03
+AD/MCI vs HC,Lasso path,C=1.0,392,166.8,57.4,0.895,0.031
+AD/MCI vs HC,ANOVA filter + L2,top 10,392,10.0,97.4,0.853,0.027
+AD/MCI vs HC,ANOVA filter + L2,top 25,392,25.0,93.6,0.918,0.023
+AD/MCI vs HC,ANOVA filter + L2,top 50,392,50.0,87.2,0.931,0.017
+AD/MCI vs HC,ANOVA filter + L2,top 100,392,100.0,74.5,0.937,0.019
+PD vs HC,Trill PCA,2048 -> 32 components,2408,392.0,83.7,,
+PD vs HC,L1 logistic,tuned penalty,392,87.2,77.8,0.893,0.054
+PD vs HC,Elastic net,tuned penalty,392,122.2,68.8,0.896,0.054
+PD vs HC,Random forest,features for 90% of importance,392,297.8,24.0,0.883,0.038
+PD vs HC,Lasso path,C=0.003,392,11.2,97.1,0.824,0.036
+PD vs HC,Lasso path,C=0.01,392,23.8,93.9,0.872,0.045
+PD vs HC,Lasso path,C=0.03,392,44.8,88.6,0.881,0.055
+PD vs HC,Lasso path,C=0.1,392,99.8,74.5,0.893,0.054
+PD vs HC,Lasso path,C=0.3,392,156.2,60.2,0.878,0.046
+PD vs HC,Lasso path,C=1.0,392,202.0,48.5,0.854,0.044
+PD vs HC,ANOVA filter + L2,top 10,392,10.0,97.4,0.822,0.031
+PD vs HC,ANOVA filter + L2,top 25,392,25.0,93.6,0.839,0.047
+PD vs HC,ANOVA filter + L2,top 50,392,50.0,87.2,0.858,0.045
+PD vs HC,ANOVA filter + L2,top 100,392,100.0,74.5,0.877,0.046

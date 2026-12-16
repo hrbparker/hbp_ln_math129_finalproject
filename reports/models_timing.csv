@@ -1,0 +1,61 @@
+task,fold,model,auc,seconds_tuning,seconds_fit,seconds_predict,seconds_total,size,size_label,params
+AD/MCI vs HC,0,L2 logistic,0.8867,0.0,0.032,0.0001,0.032,392,non-zero weights,{'C': 0.01}
+AD/MCI vs HC,0,L1 logistic,0.8982,1.701,0.043,0.0004,1.744,71,non-zero weights,{'C': 0.1}
+AD/MCI vs HC,0,Elastic net,0.8819,8.991,3.341,0.0024,12.331,175,non-zero weights,"{'C': 0.1, 'l1_ratio': 0.3}"
+AD/MCI vs HC,0,RBF SVM,0.8887,0.719,0.04,0.013,0.759,347,support vectors,"{'C': 10.0, 'gamma': np.float64(5.2297029812395815e-05), 'gamma_factor': np.float64(0.1)}"
+AD/MCI vs HC,0,Random forest,0.8962,0.0,0.494,0.0263,0.494,26636,tree nodes,"{'n_estimators': 300, 'min_samples_leaf': 3}"
+AD/MCI vs HC,0,Gradient boosting,0.903,0.0,0.321,0.0017,0.321,59,boosting iterations,"{'max_iter': 300, 'learning_rate': 0.05}"
+AD/MCI vs HC,1,L2 logistic,0.9419,0.0,0.011,0.0003,0.011,392,non-zero weights,{'C': 0.01}
+AD/MCI vs HC,1,L1 logistic,0.9425,0.456,0.032,0.0003,0.489,80,non-zero weights,{'C': 0.1}
+AD/MCI vs HC,1,Elastic net,0.9435,8.317,1.338,0.0004,9.655,109,non-zero weights,"{'C': 0.03, 'l1_ratio': 0.3}"
+AD/MCI vs HC,1,RBF SVM,0.9428,0.525,0.044,0.0144,0.57,377,support vectors,"{'C': 10.0, 'gamma': np.float64(5.2363700556233426e-05), 'gamma_factor': np.float64(0.1)}"
+AD/MCI vs HC,1,Random forest,0.9444,0.0,0.439,0.0257,0.439,27790,tree nodes,"{'n_estimators': 300, 'min_samples_leaf': 3}"
+AD/MCI vs HC,1,Gradient boosting,0.9508,0.0,0.267,0.0025,0.267,72,boosting iterations,"{'max_iter': 300, 'learning_rate': 0.05}"
+AD/MCI vs HC,2,L2 logistic,0.9461,0.0,0.009,0.0001,0.009,392,non-zero weights,{'C': 0.01}
+AD/MCI vs HC,2,L1 logistic,0.9524,0.431,0.035,0.0004,0.466,75,non-zero weights,{'C': 0.1}
+AD/MCI vs HC,2,Elastic net,0.9448,8.837,1.5,0.0009,10.337,44,non-zero weights,"{'C': 0.03, 'l1_ratio': 0.7}"
+AD/MCI vs HC,2,RBF SVM,0.9407,0.563,0.059,0.0214,0.622,599,support vectors,"{'C': 1.0, 'gamma': np.float64(5.232496212903749e-05), 'gamma_factor': np.float64(0.1)}"
+AD/MCI vs HC,2,Random forest,0.9556,0.0,0.444,0.026,0.444,26888,tree nodes,"{'n_estimators': 300, 'min_samples_leaf': 3}"
+AD/MCI vs HC,2,Gradient boosting,0.9472,0.0,0.34,0.0016,0.34,94,boosting iterations,"{'max_iter': 300, 'learning_rate': 0.05}"
+AD/MCI vs HC,3,L2 logistic,0.9439,0.0,0.01,0.0001,0.01,392,non-zero weights,{'C': 0.01}
+AD/MCI vs HC,3,L1 logistic,0.9511,0.446,0.036,0.0002,0.482,71,non-zero weights,{'C': 0.1}
+AD/MCI vs HC,3,Elastic net,0.9486,9.057,1.45,0.0005,10.507,96,non-zero weights,"{'C': 0.03, 'l1_ratio': 0.3}"
+AD/MCI vs HC,3,RBF SVM,0.9499,0.517,0.051,0.0172,0.568,464,support vectors,"{'C': 1.0, 'gamma': np.float64(0.0005240057395458993), 'gamma_factor': np.float64(1.0)}"
+AD/MCI vs HC,3,Random forest,0.9328,0.0,0.415,0.0264,0.415,26712,tree nodes,"{'n_estimators': 300, 'min_samples_leaf': 3}"
+AD/MCI vs HC,3,Gradient boosting,0.9524,0.0,0.264,0.0013,0.264,82,boosting iterations,"{'max_iter': 300, 'learning_rate': 0.05}"
+AD/MCI vs HC,4,L2 logistic,0.915,0.0,0.009,0.0001,0.009,392,non-zero weights,{'C': 0.01}
+AD/MCI vs HC,4,L1 logistic,0.939,0.404,0.032,0.0002,0.436,68,non-zero weights,{'C': 0.1}
+AD/MCI vs HC,4,Elastic net,0.9385,8.797,1.178,0.0005,9.975,91,non-zero weights,"{'C': 0.03, 'l1_ratio': 0.3}"
+AD/MCI vs HC,4,RBF SVM,0.9317,0.518,0.051,0.0176,0.569,478,support vectors,"{'C': 1.0, 'gamma': np.float64(0.0005224728447723933), 'gamma_factor': np.float64(1.0)}"
+AD/MCI vs HC,4,Random forest,0.9258,0.0,0.412,0.0265,0.412,26566,tree nodes,"{'n_estimators': 300, 'min_samples_leaf': 3}"
+AD/MCI vs HC,4,Gradient boosting,0.9283,0.0,0.256,0.0012,0.256,75,boosting iterations,"{'max_iter': 300, 'learning_rate': 0.05}"
+PD vs HC,0,L2 logistic,0.8606,0.0,0.022,0.0001,0.022,392,non-zero weights,{'C': 0.01}
+PD vs HC,0,L1 logistic,0.8708,0.412,0.04,0.0003,0.453,91,non-zero weights,{'C': 0.1}
+PD vs HC,0,Elastic net,0.8632,8.465,0.974,0.0006,9.439,114,non-zero weights,"{'C': 0.03, 'l1_ratio': 0.3}"
+PD vs HC,0,RBF SVM,0.8709,0.571,0.06,0.0212,0.631,581,support vectors,"{'C': 1.0, 'gamma': np.float64(0.0005256317302174515), 'gamma_factor': np.float64(1.0)}"
+PD vs HC,0,Random forest,0.8541,0.0,0.451,0.0265,0.451,34350,tree nodes,"{'n_estimators': 300, 'min_samples_leaf': 3}"
+PD vs HC,0,Gradient boosting,0.85,0.0,0.242,0.0012,0.242,67,boosting iterations,"{'max_iter': 300, 'learning_rate': 0.05}"
+PD vs HC,1,L2 logistic,0.9587,0.0,0.012,0.0001,0.012,392,non-zero weights,{'C': 0.01}
+PD vs HC,1,L1 logistic,0.9563,0.482,0.094,0.0002,0.576,105,non-zero weights,{'C': 0.1}
+PD vs HC,1,Elastic net,0.9597,8.357,1.043,0.0002,9.4,135,non-zero weights,"{'C': 0.03, 'l1_ratio': 0.3}"
+PD vs HC,1,RBF SVM,0.9362,0.565,0.063,0.0224,0.628,610,support vectors,"{'C': 1.0, 'gamma': np.float64(0.0005249154197579536), 'gamma_factor': np.float64(1.0)}"
+PD vs HC,1,Random forest,0.907,0.0,0.456,0.0262,0.456,35218,tree nodes,"{'n_estimators': 300, 'min_samples_leaf': 3}"
+PD vs HC,1,Gradient boosting,0.8918,0.0,0.199,0.0012,0.199,51,boosting iterations,"{'max_iter': 300, 'learning_rate': 0.05}"
+PD vs HC,2,L2 logistic,0.8198,0.0,0.008,0.0001,0.008,392,non-zero weights,{'C': 0.01}
+PD vs HC,2,L1 logistic,0.8135,0.452,0.089,0.0002,0.541,95,non-zero weights,{'C': 0.1}
+PD vs HC,2,Elastic net,0.8216,7.881,1.02,0.0011,8.902,119,non-zero weights,"{'C': 0.03, 'l1_ratio': 0.3}"
+PD vs HC,2,RBF SVM,0.846,0.623,0.059,0.0199,0.681,493,support vectors,"{'C': 10.0, 'gamma': np.float64(0.0005258023669071247), 'gamma_factor': np.float64(1.0)}"
+PD vs HC,2,Random forest,0.8578,0.0,0.46,0.0267,0.46,34860,tree nodes,"{'n_estimators': 300, 'min_samples_leaf': 3}"
+PD vs HC,2,Gradient boosting,0.8578,0.0,0.212,0.001,0.212,57,boosting iterations,"{'max_iter': 300, 'learning_rate': 0.05}"
+PD vs HC,3,L2 logistic,0.9005,0.0,0.008,0.0001,0.008,392,non-zero weights,{'C': 0.01}
+PD vs HC,3,L1 logistic,0.9035,0.438,0.02,0.0002,0.458,43,non-zero weights,{'C': 0.03}
+PD vs HC,3,Elastic net,0.9105,7.85,0.879,0.0003,8.728,117,non-zero weights,"{'C': 0.03, 'l1_ratio': 0.3}"
+PD vs HC,3,RBF SVM,0.9037,0.575,0.064,0.0219,0.639,596,support vectors,"{'C': 1.0, 'gamma': np.float64(0.0005265122508885263), 'gamma_factor': np.float64(1.0)}"
+PD vs HC,3,Random forest,0.8573,0.0,0.439,0.0255,0.439,34552,tree nodes,"{'n_estimators': 300, 'min_samples_leaf': 3}"
+PD vs HC,3,Gradient boosting,0.8693,0.0,0.224,0.0013,0.224,62,boosting iterations,"{'max_iter': 300, 'learning_rate': 0.05}"
+PD vs HC,4,L2 logistic,0.9157,0.0,0.016,0.0001,0.016,392,non-zero weights,{'C': 0.01}
+PD vs HC,4,L1 logistic,0.9198,0.455,0.053,0.0002,0.507,102,non-zero weights,{'C': 0.1}
+PD vs HC,4,Elastic net,0.9227,8.091,0.91,0.0013,9.001,126,non-zero weights,"{'C': 0.03, 'l1_ratio': 0.3}"
+PD vs HC,4,RBF SVM,0.8965,0.634,0.059,0.0192,0.692,525,support vectors,"{'C': 10.0, 'gamma': np.float64(5.2528696915576405e-05), 'gamma_factor': np.float64(0.1)}"
+PD vs HC,4,Random forest,0.9371,0.0,0.449,0.0275,0.449,35518,tree nodes,"{'n_estimators': 300, 'min_samples_leaf': 3}"
+PD vs HC,4,Gradient boosting,0.9094,0.0,0.312,0.0012,0.312,70,boosting iterations,"{'max_iter': 300, 'learning_rate': 0.05}"

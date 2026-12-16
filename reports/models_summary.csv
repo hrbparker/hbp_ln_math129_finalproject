@@ -1,0 +1,13 @@
+task,model,auc_mean,auc_sd,seconds_tuning,seconds_fit,seconds_predict,seconds_total,size,size_label,params_most_common
+AD/MCI vs HC,L2 logistic,0.9267,0.0257,0.0,0.0142,0.0001,0.0142,392.0,non-zero weights,{'C': 0.01}
+AD/MCI vs HC,L1 logistic,0.9366,0.0222,0.6876,0.0356,0.0003,0.7234,73.0,non-zero weights,{'C': 0.1}
+AD/MCI vs HC,Elastic net,0.9315,0.0279,8.7998,1.7614,0.0009,10.561,103.0,non-zero weights,"{'C': 0.03, 'l1_ratio': 0.3}"
+AD/MCI vs HC,RBF SVM,0.9308,0.0244,0.5684,0.049,0.0167,0.6176,453.0,support vectors,"{'C': 10.0, 'gamma': np.float64(5.2297029812395815e-05), 'gamma_factor': np.float64(0.1)}"
+AD/MCI vs HC,Random forest,0.931,0.0225,0.0,0.4408,0.0262,0.4408,26918.4,tree nodes,"{'n_estimators': 300, 'min_samples_leaf': 3}"
+AD/MCI vs HC,Gradient boosting,0.9363,0.021,0.0,0.2896,0.0017,0.2896,76.4,boosting iterations,"{'max_iter': 300, 'learning_rate': 0.05}"
+PD vs HC,L2 logistic,0.8911,0.0531,0.0,0.0132,0.0001,0.0132,392.0,non-zero weights,{'C': 0.01}
+PD vs HC,L1 logistic,0.8928,0.054,0.4478,0.0592,0.0002,0.507,87.2,non-zero weights,{'C': 0.1}
+PD vs HC,Elastic net,0.8955,0.0538,8.1288,0.9652,0.0007,9.094,122.2,non-zero weights,"{'C': 0.03, 'l1_ratio': 0.3}"
+PD vs HC,RBF SVM,0.8907,0.0341,0.5936,0.061,0.0209,0.6542,561.0,support vectors,"{'C': 1.0, 'gamma': np.float64(0.0005256317302174515), 'gamma_factor': np.float64(1.0)}"
+PD vs HC,Random forest,0.8827,0.0375,0.0,0.451,0.0265,0.451,34899.6,tree nodes,"{'n_estimators': 300, 'min_samples_leaf': 3}"
+PD vs HC,Gradient boosting,0.8757,0.0246,0.0,0.2378,0.0012,0.2378,61.4,boosting iterations,"{'max_iter': 300, 'learning_rate': 0.05}"
